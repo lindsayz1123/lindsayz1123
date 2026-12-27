@@ -1,5 +1,5 @@
 
-# Hi, I'm Lindsay Zhu 👋
+# Hi, I'm Lindsay Zhu 
 
 **Computer Science & Business Administration @ Northeastern University**
 
